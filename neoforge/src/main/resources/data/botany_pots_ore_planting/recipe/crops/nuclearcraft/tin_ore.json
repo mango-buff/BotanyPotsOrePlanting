@@ -27,7 +27,7 @@
       "items": [
         {
           "result": {
-            "id": "nuclearcraft:tin_chunk"
+            "id": "nuclearcraft:raw_tin"
           },
           "chance": 1.0
         }

@@ -27,7 +27,7 @@
       "items": [
         {
           "result": {
-            "id": "nuclearcraft:lithium_chunk"
+            "id": "nuclearcraft:raw_lithium"
           },
           "chance": 1.0
         }
