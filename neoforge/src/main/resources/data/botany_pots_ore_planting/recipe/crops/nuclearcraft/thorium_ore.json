@@ -27,7 +27,7 @@
       "items": [
         {
           "result": {
-            "id": "nuclearcraft:thorium_chunk"
+            "id": "nuclearcraft:raw_thorium"
           },
           "chance": 1.0
         }

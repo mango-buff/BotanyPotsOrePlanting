@@ -27,7 +27,7 @@
       "items": [
         {
           "result": {
-            "id": "nuclearcraft:boron_chunk"
+            "id": "nuclearcraft:raw_boron"
           },
           "chance": 1.0
         }
